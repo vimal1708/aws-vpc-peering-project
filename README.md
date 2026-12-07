@@ -106,6 +106,16 @@ Amazon Linux 2023 was used for both instances.
 - Deploy EC2 instances inside custom VPCs.
 - Understand basic AWS networking and cloud infrastructure.
 
+## Project Screenshots
+
+1. VPC Configuration
+2. Subnet Configuration
+3. VPC Peering Connection
+4. College Route Table
+5. Company Route Table
+6. Security Groups
+7. EC2 Instances
+
 ## Technologies Used
 
 - Amazon Web Services (AWS)
